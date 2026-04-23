@@ -1,0 +1,1 @@
+ /Users/lucianonunesdesiqueira/Downloads/padaria_sys\ 5/build/6c9cdfac2fb84db9547c11be1497bda4/dart_build_result.json:  /Users/lucianonunesdesiqueira/Documents/flutter/bin/cache/dart-sdk/version /Users/lucianonunesdesiqueira/Downloads/padaria_sys\ 5/.dart_tool/package_config.json /Users/lucianonunesdesiqueira/Downloads/padaria_sys\ 5/pubspec.yaml

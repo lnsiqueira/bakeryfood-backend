@@ -1,0 +1,1 @@
+ /Users/lucianonunesdesiqueira/Downloads/padaria_sys\ 5/build/web/manifest.json:  /Users/lucianonunesdesiqueira/Downloads/padaria_sys\ 5/web/index.html /Users/lucianonunesdesiqueira/Downloads/padaria_sys\ 5/web/manifest.json

@@ -1,0 +1,72 @@
+{
+  "produtos_venda": [
+    {"cod_produto_venda": "PV001", "cod_empresa": "E001", "nome": "Pão Francês", "preco": 0.75, "categoria": "Pães", "ativo": true},
+    {"cod_produto_venda": "PV002", "cod_empresa": "E001", "nome": "Bolo de Chocolate", "preco": 45.00, "categoria": "Bolos", "ativo": true},
+    {"cod_produto_venda": "PV003", "cod_empresa": "E001", "nome": "Croissant", "preco": 6.50, "categoria": "Pães", "ativo": true},
+    {"cod_produto_venda": "PV004", "cod_empresa": "E001", "nome": "Pão de Queijo (un)", "preco": 3.50, "categoria": "Salgados", "ativo": true},
+    {"cod_produto_venda": "PV005", "cod_empresa": "E001", "nome": "Sonho Recheado", "preco": 5.00, "categoria": "Doces", "ativo": true},
+    {"cod_produto_venda": "PV006", "cod_empresa": "E001", "nome": "Torta de Morango", "preco": 65.00, "categoria": "Bolos", "ativo": true},
+    {"cod_produto_venda": "PV007", "cod_empresa": "E001", "nome": "Café Espresso", "preco": 5.00, "categoria": "Bebidas", "ativo": true},
+    {"cod_produto_venda": "PV008", "cod_empresa": "E001", "nome": "Coxinha de Frango", "preco": 6.00, "categoria": "Salgados", "ativo": true}
+  ],
+  "vendas": [
+    {
+      "cod_venda": "V001",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "data_venda": "2025-04-22T09:15:00",
+      "forma_pagamento": "dinheiro",
+      "status": "finalizado",
+      "itens": [
+        {"cod_produto_venda": "PV001", "qtde": 20, "preco_unitario": 0.75},
+        {"cod_produto_venda": "PV007", "qtde": 2, "preco_unitario": 5.00}
+      ]
+    },
+    {
+      "cod_venda": "V002",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "data_venda": "2025-04-22T10:30:00",
+      "forma_pagamento": "cartao_debito",
+      "status": "finalizado",
+      "itens": [
+        {"cod_produto_venda": "PV002", "qtde": 1, "preco_unitario": 45.00},
+        {"cod_produto_venda": "PV004", "qtde": 6, "preco_unitario": 3.50}
+      ]
+    },
+    {
+      "cod_venda": "V003",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "data_venda": "2025-04-22T11:00:00",
+      "forma_pagamento": "pix",
+      "status": "finalizado",
+      "itens": [
+        {"cod_produto_venda": "PV006", "qtde": 1, "preco_unitario": 65.00},
+        {"cod_produto_venda": "PV005", "qtde": 3, "preco_unitario": 5.00}
+      ]
+    },
+    {
+      "cod_venda": "V004",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "data_venda": "2025-04-22T14:20:00",
+      "forma_pagamento": "cartao_credito",
+      "status": "finalizado",
+      "itens": [
+        {"cod_produto_venda": "PV003", "qtde": 4, "preco_unitario": 6.50},
+        {"cod_produto_venda": "PV008", "qtde": 5, "preco_unitario": 6.00}
+      ]
+    }
+  ],
+  "caixas": [
+    {
+      "cod_caixa": "CX001",
+      "cod_unidade": "U001",
+      "data_abertura": "2025-04-22T07:00:00",
+      "data_fechamento": null,
+      "status": "aberto",
+      "saldo_inicial": 200.00
+    }
+  ]
+}

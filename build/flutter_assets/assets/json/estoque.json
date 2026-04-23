@@ -1,0 +1,250 @@
+{
+  "categorias": [
+    {
+      "cod_categoria": "CAT001",
+      "nome": "Farinhas e Amidos"
+    },
+    {
+      "cod_categoria": "CAT002",
+      "nome": "Açúcares e Adoçantes"
+    },
+    {
+      "cod_categoria": "CAT003",
+      "nome": "Gorduras e Óleos"
+    },
+    {
+      "cod_categoria": "CAT004",
+      "nome": "Laticínios"
+    },
+    {
+      "cod_categoria": "CAT005",
+      "nome": "Ovos"
+    },
+    {
+      "cod_categoria": "CAT006",
+      "nome": "Fermento e Melhoradores"
+    },
+    {
+      "cod_categoria": "CAT007",
+      "nome": "Embalagens"
+    },
+    {
+      "cod_categoria": "CAT008",
+      "nome": "Recheios e Coberturas"
+    }
+  ],
+  "produtos": [
+    {
+      "cod_produto": "P001",
+      "cod_empresa": "E001",
+      "nome": "Farinha de Trigo Especial",
+      "unidade": "kg",
+      "cod_categoria": "CAT001",
+      "cod_fornecedor": "F001",
+      "codigo_barras": "7891234500001",
+      "ultimo_valor_compra": 4.3
+    },
+    {
+      "cod_produto": "P002",
+      "cod_empresa": "E001",
+      "nome": "Açúcar Refinado",
+      "unidade": "kg",
+      "cod_categoria": "CAT002",
+      "cod_fornecedor": "F002",
+      "codigo_barras": "7891234500002",
+      "ultimo_valor_compra": 3.8
+    },
+    {
+      "cod_produto": "P003",
+      "cod_empresa": "E001",
+      "nome": "Manteiga sem Sal",
+      "unidade": "kg",
+      "cod_categoria": "CAT003",
+      "cod_fornecedor": "F003",
+      "codigo_barras": "7891234500003",
+      "ultimo_valor_compra": 32.0
+    },
+    {
+      "cod_produto": "P004",
+      "cod_empresa": "E001",
+      "nome": "Leite Integral",
+      "unidade": "L",
+      "cod_categoria": "CAT004",
+      "cod_fornecedor": "F003",
+      "codigo_barras": "7891234500004",
+      "ultimo_valor_compra": 4.2
+    },
+    {
+      "cod_produto": "P005",
+      "cod_empresa": "E001",
+      "nome": "Ovos Brancos",
+      "unidade": "dz",
+      "cod_categoria": "CAT005",
+      "cod_fornecedor": "F004",
+      "codigo_barras": "7891234500005",
+      "ultimo_valor_compra": 12.0
+    },
+    {
+      "cod_produto": "P006",
+      "cod_empresa": "E001",
+      "nome": "Fermento Biológico Seco",
+      "unidade": "kg",
+      "cod_categoria": "CAT006",
+      "cod_fornecedor": "F001",
+      "codigo_barras": "7891234500006",
+      "ultimo_valor_compra": 22.0
+    },
+    {
+      "cod_produto": "P007",
+      "cod_empresa": "E001",
+      "nome": "Chocolate em Pó 50%",
+      "unidade": "kg",
+      "cod_categoria": "CAT008",
+      "cod_fornecedor": "F005",
+      "codigo_barras": "7891234500007",
+      "ultimo_valor_compra": 28.5
+    },
+    {
+      "cod_produto": "P008",
+      "cod_empresa": "E001",
+      "nome": "Sal Refinado",
+      "unidade": "kg",
+      "cod_categoria": "CAT001",
+      "cod_fornecedor": "F002",
+      "codigo_barras": "7891234500008",
+      "ultimo_valor_compra": 2.1
+    },
+    {
+      "cod_produto": "P009",
+      "cod_empresa": "E001",
+      "nome": "Óleo de Soja",
+      "unidade": "L",
+      "cod_categoria": "CAT003",
+      "cod_fornecedor": "F002",
+      "codigo_barras": "7891234500009",
+      "ultimo_valor_compra": 6.8
+    },
+    {
+      "cod_produto": "P010",
+      "cod_empresa": "E001",
+      "nome": "Creme de Leite",
+      "unidade": "L",
+      "cod_categoria": "CAT004",
+      "cod_fornecedor": "F003",
+      "codigo_barras": "7891234500010",
+      "ultimo_valor_compra": 8.9
+    }
+  ],
+  "estoque": [
+    {
+      "cod_estoque": "EST001",
+      "cod_produto": "P001",
+      "cod_unidade": "U001",
+      "qtde_atual": 120.0,
+      "qtde_minima": 50.0,
+      "qtde_maxima": 300.0,
+      "custo_medio": 4.5,
+      "pct_critico": 10,
+      "pct_alerta": 30
+    },
+    {
+      "cod_estoque": "EST002",
+      "cod_produto": "P002",
+      "cod_unidade": "U001",
+      "qtde_atual": 45.0,
+      "qtde_minima": 40.0,
+      "qtde_maxima": 200.0,
+      "custo_medio": 3.8,
+      "pct_critico": 15,
+      "pct_alerta": 35
+    },
+    {
+      "cod_estoque": "EST003",
+      "cod_produto": "P003",
+      "cod_unidade": "U001",
+      "qtde_atual": 8.0,
+      "qtde_minima": 15.0,
+      "qtde_maxima": 80.0,
+      "custo_medio": 32.0,
+      "pct_critico": 20,
+      "pct_alerta": 40
+    },
+    {
+      "cod_estoque": "EST004",
+      "cod_produto": "P004",
+      "cod_unidade": "U001",
+      "qtde_atual": 30.0,
+      "qtde_minima": 20.0,
+      "qtde_maxima": 100.0,
+      "custo_medio": 4.2,
+      "pct_critico": 15,
+      "pct_alerta": 30
+    },
+    {
+      "cod_estoque": "EST005",
+      "cod_produto": "P005",
+      "cod_unidade": "U001",
+      "qtde_atual": 6.0,
+      "qtde_minima": 10.0,
+      "qtde_maxima": 50.0,
+      "custo_medio": 12.0,
+      "pct_critico": 20,
+      "pct_alerta": 40
+    },
+    {
+      "cod_estoque": "EST006",
+      "cod_produto": "P006",
+      "cod_unidade": "U001",
+      "qtde_atual": 3.0,
+      "qtde_minima": 5.0,
+      "qtde_maxima": 30.0,
+      "custo_medio": 22.0,
+      "pct_critico": 25,
+      "pct_alerta": 50
+    },
+    {
+      "cod_estoque": "EST007",
+      "cod_produto": "P007",
+      "cod_unidade": "U001",
+      "qtde_atual": 18.0,
+      "qtde_minima": 10.0,
+      "qtde_maxima": 60.0,
+      "custo_medio": 28.5,
+      "pct_critico": 10,
+      "pct_alerta": 25
+    },
+    {
+      "cod_estoque": "EST008",
+      "cod_produto": "P008",
+      "cod_unidade": "U001",
+      "qtde_atual": 55.0,
+      "qtde_minima": 20.0,
+      "qtde_maxima": 100.0,
+      "custo_medio": 2.1,
+      "pct_critico": 5,
+      "pct_alerta": 20
+    },
+    {
+      "cod_estoque": "EST009",
+      "cod_produto": "P009",
+      "cod_unidade": "U001",
+      "qtde_atual": 14.0,
+      "qtde_minima": 20.0,
+      "qtde_maxima": 80.0,
+      "custo_medio": 6.8,
+      "pct_critico": 10,
+      "pct_alerta": 25
+    },
+    {
+      "cod_estoque": "EST010",
+      "cod_produto": "P010",
+      "cod_unidade": "U001",
+      "qtde_atual": 12.0,
+      "qtde_minima": 10.0,
+      "qtde_maxima": 50.0,
+      "custo_medio": 8.9,
+      "pct_critico": 15,
+      "pct_alerta": 35
+    }
+  ]
+}

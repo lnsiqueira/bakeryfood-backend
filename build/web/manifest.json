@@ -1,0 +1,12 @@
+{
+    "name": "PadariaSys",
+    "short_name": "PadariaSys",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0F1117",
+    "theme_color": "#E8A838",
+    "description": "Sistema de Gestão de Padarias",
+    "orientation": "landscape",
+    "prefer_related_applications": false,
+    "icons": []
+}

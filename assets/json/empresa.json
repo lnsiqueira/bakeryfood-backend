@@ -1,0 +1,17 @@
+{
+  "empresas": [
+    {"cod_empresa": "E001", "nome": "Rede Pão Dourado", "cnpj": "12.345.678/0001-00"},
+    {"cod_empresa": "E002", "nome": "Grupo Trigo & Arte", "cnpj": "98.765.432/0001-00"}
+  ],
+  "unidades": [
+    {"cod_unidade": "U001", "cod_empresa": "E001", "nome": "Unidade Centro", "endereco": "Rua das Flores, 100"},
+    {"cod_unidade": "U002", "cod_empresa": "E001", "nome": "Unidade Norte", "endereco": "Av. Brasil, 500"},
+    {"cod_unidade": "U003", "cod_empresa": "E002", "nome": "Filial Paulista", "endereco": "Rua Paulista, 200"}
+  ],
+  "usuarios": [
+    {"cod_usuario": "USR001", "cod_empresa": "E001", "cod_unidade": "U001", "nome": "Carlos Confeiteiro", "perfil": "confeiteiro", "senha": "1234"},
+    {"cod_usuario": "USR002", "cod_empresa": "E001", "cod_unidade": "U001", "nome": "Ana Estoquista", "perfil": "estoquista", "senha": "1234"},
+    {"cod_usuario": "USR003", "cod_empresa": "E001", "cod_unidade": "U001", "nome": "Roberto Gerente", "perfil": "gerente", "senha": "1234"},
+    {"cod_usuario": "USR004", "cod_empresa": "E001", "cod_unidade": "U002", "nome": "Julia Compras", "perfil": "compras", "senha": "1234"}
+  ]
+}

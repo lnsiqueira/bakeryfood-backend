@@ -1,0 +1,84 @@
+{
+  "fornecedores": [
+    {"cod_fornecedor": "F001", "cod_empresa": "E001", "nome": "Moinho São Jorge",        "cnpj": "11.222.333/0001-44", "contato": "vendas@moinhosjorge.com.br",  "telefone": "(11) 3333-4444"},
+    {"cod_fornecedor": "F002", "cod_empresa": "E001", "nome": "Distribuidora Alimentos", "cnpj": "22.333.444/0001-55", "contato": "comercial@distalim.com.br",    "telefone": "(11) 4444-5555"},
+    {"cod_fornecedor": "F003", "cod_empresa": "E001", "nome": "Laticínios Bela Vista",   "cnpj": "33.444.555/0001-66", "contato": "pedidos@belavista.com.br",     "telefone": "(11) 5555-6666"},
+    {"cod_fornecedor": "F004", "cod_empresa": "E001", "nome": "Avicultura Boa Galinha",  "cnpj": "44.555.666/0001-77", "contato": "vendas@boagalinha.com.br",     "telefone": "(11) 6666-7777"},
+    {"cod_fornecedor": "F005", "cod_empresa": "E001", "nome": "Cacau Premium Ltda",      "cnpj": "55.666.777/0001-88", "contato": "comercial@cacaupremium.com.br","telefone": "(11) 7777-8888"}
+  ],
+  "requisicoes": [
+    {
+      "cod_requisicao": "REQ001",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "cod_usuario_solicitante": "USR001",
+      "data_solicitacao": "2025-04-20T08:30:00",
+      "status": "entregue",
+      "observacao": "Para produção de pães especiais",
+      "cod_usuario_liberacao": "USR002",
+      "data_liberacao": "2025-04-20T09:15:00",
+      "itens": [
+        {"cod_produto": "P001", "qtde_solicitada": 25.0, "qtde_entregue": 25.0},
+        {"cod_produto": "P002", "qtde_solicitada": 10.0, "qtde_entregue": 10.0},
+        {"cod_produto": "P006", "qtde_solicitada": 1.0,  "qtde_entregue": 0.5}
+      ]
+    },
+    {
+      "cod_requisicao": "REQ002",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "cod_usuario_solicitante": "USR001",
+      "data_solicitacao": "2025-04-22T07:00:00",
+      "status": "pendente",
+      "observacao": "Produção de bolos para o fim de semana",
+      "itens": [
+        {"cod_produto": "P001", "qtde_solicitada": 15.0, "qtde_entregue": 0.0},
+        {"cod_produto": "P003", "qtde_solicitada": 5.0,  "qtde_entregue": 0.0},
+        {"cod_produto": "P007", "qtde_solicitada": 3.0,  "qtde_entregue": 0.0},
+        {"cod_produto": "P005", "qtde_solicitada": 4.0,  "qtde_entregue": 0.0}
+      ]
+    }
+  ],
+  "pedidos_compra": [
+    {
+      "cod_pedido": "PC001",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "cod_fornecedor": "F001",
+      "cod_usuario": "USR004",
+      "data_pedido": "2025-04-18T10:00:00",
+      "data_previsao": "2025-04-21T00:00:00",
+      "status": "recebido",
+      "cod_usuario_recebimento": "USR002",
+      "data_recebimento": "2025-04-21T14:30:00",
+      "observacao_recebimento": "Mercadoria recebida completa e em boas condições.",
+      "itens": [
+        {"cod_produto": "P001", "qtde": 100.0, "preco_unitario": 4.30, "qtde_recebida": 100.0},
+        {"cod_produto": "P006", "qtde": 10.0,  "preco_unitario": 21.50,"qtde_recebida": 10.0}
+      ]
+    },
+    {
+      "cod_pedido": "PC002",
+      "cod_empresa": "E001",
+      "cod_unidade": "U001",
+      "cod_fornecedor": "F003",
+      "cod_usuario": "USR004",
+      "data_pedido": "2025-04-22T09:00:00",
+      "data_previsao": "2025-04-24T00:00:00",
+      "status": "enviado",
+      "itens": [
+        {"cod_produto": "P003", "qtde": 20.0, "preco_unitario": 31.00, "qtde_recebida": 0},
+        {"cod_produto": "P004", "qtde": 50.0, "preco_unitario": 4.10,  "qtde_recebida": 0},
+        {"cod_produto": "P010", "qtde": 30.0, "preco_unitario": 8.70,  "qtde_recebida": 0}
+      ]
+    }
+  ],
+  "historico_precos": [
+    {"cod_produto": "P001", "cod_fornecedor": "F001", "preco": 4.10, "data_compra": "2025-03-01T10:00:00", "cod_pedido": "PC000"},
+    {"cod_produto": "P001", "cod_fornecedor": "F002", "preco": 4.50, "data_compra": "2025-03-15T10:00:00", "cod_pedido": "PC000"},
+    {"cod_produto": "P001", "cod_fornecedor": "F001", "preco": 4.30, "data_compra": "2025-04-18T10:00:00", "cod_pedido": "PC001"},
+    {"cod_produto": "P006", "cod_fornecedor": "F001", "preco": 21.50,"data_compra": "2025-04-18T10:00:00", "cod_pedido": "PC001"},
+    {"cod_produto": "P003", "cod_fornecedor": "F003", "preco": 30.00,"data_compra": "2025-03-10T10:00:00", "cod_pedido": "PC000"},
+    {"cod_produto": "P004", "cod_fornecedor": "F003", "preco": 4.00, "data_compra": "2025-03-10T10:00:00", "cod_pedido": "PC000"}
+  ]
+}
